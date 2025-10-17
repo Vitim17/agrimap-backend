@@ -1,0 +1,6 @@
+{
+  "alertas": [
+    {"tipo": "Baixa umidade", "nivel": "moderado", "data": "2025-10-07"},
+    {"tipo": "NDVI em queda", "nivel": "leve", "data": "2025-10-06"}
+  ]
+}

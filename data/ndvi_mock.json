@@ -1,0 +1,9 @@
+{
+  "area": "Fazenda São José",
+  "ndvi_atual": 0.82,
+  "historico": [
+    {"data": "Ago", "ndvi": 0.82},
+    {"data": "Set", "ndvi": 0.79},
+    {"data": "Out", "ndvi": 0.65}
+  ]
+}
