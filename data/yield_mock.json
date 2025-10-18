@@ -1,0 +1,18 @@
+{
+  "Fazenda São José": [
+    {"ano": 2021, "produtividade": 58},
+    {"ano": 2022, "produtividade": 62},
+    {"ano": 2023, "produtividade": 69}
+  ],
+  "Fazenda Santa Maria": [
+    {"ano": 2021, "produtividade": 54},
+    {"ano": 2022, "produtividade": 60},
+    {"ano": 2023, "produtividade": 64}
+  ],
+  "Fazenda Boa Vista": [
+    {"ano": 2021, "produtividade": 50},
+    {"ano": 2022, "produtividade": 53},
+    {"ano": 2023, "produtividade": 58}
+  ]
+}
+

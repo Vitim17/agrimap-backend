@@ -18,7 +18,8 @@ agrimap-backend/
 ├── data/                   # Dados mock em JSON
 │   ├── ndvi_mock.json     # Dados de NDVI dos campos
 │   ├── weather_mock.json  # Dados meteorológicos
-│   └── alerts_mock.json   # Alertas do sistema
+│   ├── alerts_mock.json   # Alertas do sistema
+│   └── yield_mock.json    # Dados de produtividade
 ├── requirements.txt        # Dependências Python
 ├── .gitignore             # Arquivos ignorados pelo Git
 └── README.md              # Este arquivo
@@ -59,6 +60,7 @@ A API estará disponível em: `http://localhost:8001`
 - `GET /ndvi` - Dados de NDVI
 - `GET /weather` - Dados meteorológicos
 - `GET /alerts` - Alertas do sistema
+- `GET /yield` - Dados de produtividade das fazendas
 
 ## 🌐 URLs
 
@@ -72,6 +74,7 @@ Os arquivos JSON na pasta `data/` contêm dados de exemplo para:
 - **NDVI**: Índices de vegetação dos campos agrícolas
 - **Weather**: Dados meteorológicos e precipitação
 - **Alerts**: Alertas de pragas, doenças e condições climáticas
+- **Yield**: Dados históricos de produtividade das fazendas (sacas/hectare)
 
 ## 🔧 Tecnologias Utilizadas
 
